@@ -1,0 +1,46 @@
+## Interface: 16001
+## Title: Press |cff40ff8cThis|r
+## Notes: Shows a Warrior which button to press next. Fury, Arms, Protection, leveling and PvP. Type /press
+## Author: Yungslaya
+## Version: 1.0.0
+## SavedVariables: PressThisDB
+## IconTexture: Interface\AddOns\PressThis\Media\icon.tga
+## AddonCompartmentFunc: PressThis_OnCompartment
+
+Libs/LibHiddenValues/LibHiddenValues.xml
+Core/Init.lua
+Core/Safe.lua
+Core/Registry.lua
+Sense/Spells.lua
+Sense/Power.lua
+Sense/Health.lua
+Sense/Casts.lua
+Sense/Cooldowns.lua
+Sense/Auras.lua
+Sense/Procs.lua
+Sense/Swing.lua
+Sense/Gear.lua
+Sense/Enemies.lua
+Sense/Kick.lua
+Sense/Bags.lua
+Sense/Foe.lua
+Sense/Control.lua
+Engine/Toggles.lua
+Engine/Board.lua
+Engine/State.lua
+Engine/Picker.lua
+Engine/Forecast.lua
+Engine/Loop.lua
+UI/Look.lua
+UI/Keybinds.lua
+UI/Display.lua
+UI/Options.lua
+UI/Window.lua
+Debug/Report.lua
+Classes/Warrior/Kit.lua
+Classes/Warrior/Leveling.lua
+Classes/Warrior/Arms.lua
+Classes/Warrior/Fury.lua
+Classes/Warrior/Protection.lua
+Classes/Warrior/Pvp.lua
+Classes/Warrior/SwordBoard.lua

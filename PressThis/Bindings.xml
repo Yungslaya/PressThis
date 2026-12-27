@@ -1,0 +1,11 @@
+<Bindings>
+	<Binding name="PRESSTHIS_CDS" header="PRESSTHIS" category="ADDONS">
+		PressThis_CycleCooldowns()
+	</Binding>
+	<Binding name="PRESSTHIS_AOE" category="ADDONS">
+		PressThis_CycleAoe()
+	</Binding>
+	<Binding name="PRESSTHIS_DEF" category="ADDONS">
+		PressThis_CycleDefensives()
+	</Binding>
+</Bindings>
