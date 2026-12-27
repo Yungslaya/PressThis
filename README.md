@@ -6,6 +6,10 @@ Shows your Warrior which button to press. An addon for **World of Warcraft: Fore
 
 Fury, Arms, Protection, leveling from level 1, and fights against other players. Type **/press**.
 
+[![Watch the video: Press This](https://img.youtube.com/vi/AVrrU4uzBjI/maxresdefault.jpg)](https://youtu.be/AVrrU4uzBjI)
+
+**[Watch the video on YouTube](https://youtu.be/AVrrU4uzBjI)**
+
 ![Green means press it](https://raw.githubusercontent.com/Yungslaya/PressThis/main/.previews/01-now.jpg)
 
 ## What you see
