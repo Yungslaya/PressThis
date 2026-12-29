@@ -3,7 +3,7 @@ local ADDON, Press = ...
 PressThis = Press
 
 Press.name = ADDON or "PressThis"
-Press.version = "1.0.0"
+Press.version = "1.0.1"
 Press.ready = false
 Press.class = nil
 Press.commands = {}

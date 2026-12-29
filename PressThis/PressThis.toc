@@ -2,7 +2,7 @@
 ## Title: Press |cff40ff8cThis|r
 ## Notes: Shows a Warrior which button to press next. Fury, Arms, Protection, leveling and PvP. Type /press
 ## Author: Yungslaya
-## Version: 1.0.0
+## Version: 1.0.1
 ## SavedVariables: PressThisDB
 ## IconTexture: Interface\AddOns\PressThis\Media\icon.tga
 ## AddonCompartmentFunc: PressThis_OnCompartment

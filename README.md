@@ -55,4 +55,5 @@ Turn any button off, save big cooldowns for elites, change the size, and drag th
 `/press` settings, `/press unlock` move the keys, `/press lock`, `/press reset`, `/press why` why this button, `/press help` everything else
 
 ## What's new
+- **1.0.1:** A new icon, and the maker is now called Undergeared. Fully restart WoW after updating.
 - **1.0.0:** First release. Fully restart WoW.

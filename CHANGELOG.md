@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 (2026-12-28)
+
+- **New icon and name.** A new icon, and the maker is now called Undergeared.
+
+Fully restart WoW after updating.
+
 ## 1.0.0 (2026-12-26)
 
 - **First release.** Everything below is new.
